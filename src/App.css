@@ -1,0 +1,12 @@
+#part1{
+  background-image: url('https://www.whoa.in/download/amazing-house-in-amazing-place-hd-wallpaper');
+  background-size: cover;
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+#row1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
